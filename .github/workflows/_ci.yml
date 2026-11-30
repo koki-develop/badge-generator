@@ -21,3 +21,4 @@ jobs:
       - uses: ./.github/actions/setup-frontend
 
       - run: bun run build
+      - run: bun run lint

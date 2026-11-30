@@ -1,18 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
   output: "standalone",
-  webpack: (config) => {
-    config.module.rules.push(
-      ...[
-        {
-          test: /\.svg$/,
-          use: ["@svgr/webpack"],
-        },
-      ],
-    );
-    return config;
+  agentRules: false,
+  turbopack: {
+    rules: {
+      "*.svg": {
+        loaders: ["@svgr/webpack"],
+        as: "*.js",
+      },
+    },
   },
   async rewrites() {
     return [

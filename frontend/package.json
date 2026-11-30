@@ -8,7 +8,7 @@
     "prebuild": "bun run build:logos",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "fmt": "prettier --write .",
     "e2e": "stepci run e2e/workflow.yml"
   },
@@ -21,7 +21,7 @@
     "copy-to-clipboard": "3.3.2",
     "date-fns": "2.29.3",
     "firebase-admin": "11.0.1",
-    "next": "15.5.29",
+    "next": "16.4.6",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-icons": "4.4.0",
@@ -34,16 +34,16 @@
     "@types/node": "18.19.130",
     "@types/react": "18.0.21",
     "@types/react-dom": "18.0.6",
-    "@typescript-eslint/eslint-plugin": "5.62.0",
-    "eslint": "8.24.0",
-    "eslint-config-next": "14.2.35",
-    "eslint-config-prettier": "8.5.0",
-    "eslint-plugin-unused-imports": "2.0.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.4.6",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-plugin-import-x": "4.18.1",
+    "eslint-plugin-unused-imports": "4.4.1",
     "postcss": "8.5.23",
     "prettier": "3.5.3",
     "prettier-plugin-tailwindcss": "0.6.12",
     "stepci": "2.5.6",
     "tailwindcss": "4.2.2",
-    "typescript": "4.8.4"
+    "typescript": "5.9.3"
   }
 }
