@@ -60,9 +60,9 @@ npm run build:logos
 plastic, flat, flat-square, social, for-the-badge
 
 ## 技術スタック
-- Next.js 14.2.30 (React 18.2.0)
-- TypeScript 4.8.4
-- Node.js 18.20.6
+- Next.js 16.4.6 (React 18.2.0)
+- TypeScript 5.9.3
+- Node.js 26.13.1
 - Firebase Admin SDK（Firestore）
 - Tailwind CSS
 - badge-maker（SVG生成）
