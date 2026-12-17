@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/koki-develop/badge-generator/compare/v0.1.2...v0.1.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update Next.js to v16.5.2 ([#105](https://github.com/koki-develop/badge-generator/issues/105)) ([ef9dc8e](https://github.com/koki-develop/badge-generator/commit/ef9dc8e7cb1888f7b6ea8505d7e2f81200832ce5))
+
 ## [0.1.2](https://github.com/koki-develop/badge-generator/compare/v0.1.1...v0.1.2) (2026-12-10)
 
 
